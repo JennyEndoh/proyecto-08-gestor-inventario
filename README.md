@@ -156,5 +156,37 @@ Esta funcionalidad permite detectar posibles roturas de stock y anticipar las ne
 
 
 
+#### 6\. Cuarta funcionalidad: generación del informe final
 
+
+
+Se ha desarrollado la función mostrar\_informe(), encargada de presentar de forma organizada los resultados obtenidos por las funciones anteriores.
+
+
+
+El informe incluye:
+
+
+
+Inventario actualizado después de procesar las transacciones.
+
+
+
+Número de transacciones aceptadas e incidencias detectadas.
+
+
+
+Detalle de los errores encontrados.
+
+
+
+Valor económico total del inventario.
+
+
+
+Productos que necesitan reposición y unidades necesarias.
+
+
+
+Esta funcionalidad permite visualizar rápidamente el estado del inventario y facilita la toma de decisiones relacionadas con las compras y el control de existencias.
 
