@@ -1,6 +1,6 @@
 ### **Proyecto 08: Gestor de Inventario y Alerta de Reposición**
 
-1. ##### Descripción del proyecto
+1. #### Descripción del proyecto
 
 Este proyecto consiste en desarrollar un programa en Python que permita gestionar el inventario de un almacén.
 
@@ -10,7 +10,7 @@ Además, permitirá identificar productos que necesitan reposición y calcular e
 
 
 
-##### 2.Dataset inicial
+#### 2.Dataset inicial
 
 
 
@@ -34,7 +34,7 @@ Cada transacción contiene el tipo de operación, el SKU del producto y la canti
 
 
 
-##### 3\. Primera funcionalidad: procesamiento de transacciones
+#### 3\. Primera funcionalidad: procesamiento de transacciones
 
 
 
@@ -96,7 +96,7 @@ Incidencias: 2.
 
 
 
-##### 4\. Segunda funcionalidad: cálculo del valor económico
+#### 4\. Segunda funcionalidad: cálculo del valor económico
 
 
 
@@ -121,6 +121,38 @@ Valor económico del inventario: 995 €.
 
 
 Esta métrica permite conocer el valor de las existencias que permanecen disponibles en el almacén.
+
+
+
+#### 5\. Tercera funcionalidad: detección de reposición
+
+
+
+Se ha implementado la función detectar\_reposicion(), que identifica los productos cuyo stock actual está por debajo del stock mínimo establecido.
+
+
+
+La función calcula automáticamente las unidades necesarias para alcanzar el nivel mínimo de existencias.
+
+
+
+Resultados obtenidos:
+
+
+
+Productos que necesitan reposición: 3.
+
+
+
+Unidades totales que se necesitan reponer: 7.
+
+
+
+Productos identificados: Teclado RGB, Monitor 24 y Audífonos Pro.
+
+
+
+Esta funcionalidad permite detectar posibles roturas de stock y anticipar las necesidades de compra.
 
 
 
