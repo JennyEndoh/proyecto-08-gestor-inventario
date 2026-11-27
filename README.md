@@ -34,5 +34,63 @@ Cada transacción contiene el tipo de operación, el SKU del producto y la canti
 
 
 
+##### 3\. Primera funcionalidad: procesamiento de transacciones
+
+
+
+Se ha implementado la función procesar\_transacciones(), encargada de gestionar los movimientos del inventario.
+
+
+
+La función permite:
+
+
+
+Recorrer las transacciones mediante un bucle.
+
+
+
+Comprobar que las cantidades sean enteros positivos.
+
+
+
+Validar que los SKU existan en el inventario.
+
+
+
+Comprobar que haya stock suficiente antes de aceptar una venta.
+
+
+
+Actualizar las existencias mediante ventas y devoluciones.
+
+
+
+Registrar las operaciones rechazadas como incidencias.
+
+
+
+
+
+La función devuelve tres resultados: el inventario actualizado, las transacciones aceptadas y las incidencias detectadas.
+
+
+
+
+
+Prueba con el dataset inicial:
+
+
+
+Operaciones aceptadas: 3.
+
+
+
+Operaciones rechazadas: 2.
+
+
+
+Incidencias: 2.
+
 
 
