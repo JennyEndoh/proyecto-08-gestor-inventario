@@ -94,3 +94,35 @@ Incidencias: 2.
 
 
 
+
+
+##### 4\. Segunda funcionalidad: cálculo del valor económico
+
+
+
+Se ha implementado la función calcular\_valor\_inventario(), encargada de calcular el valor económico total de las existencias disponibles.
+
+
+
+Para ello, se recorre el diccionario del inventario mediante el método .items() y se multiplica el stock actual de cada producto por su coste unitario.
+
+
+
+Los resultados individuales se acumulan para obtener el valor total.
+
+
+
+Resultado obtenido con el dataset inicial tras procesar las transacciones:
+
+
+
+Valor económico del inventario: 995 €.
+
+
+
+Esta métrica permite conocer el valor de las existencias que permanecen disponibles en el almacén.
+
+
+
+
+
